@@ -1,0 +1,48 @@
+PROJECT: IRONVEIL — THE CINEMATIC SPORTS NUTRITION EXPERIENCE
+Create an extraordinary, next-generation digital experience for IRONVEIL, a premium sports nutrition and gym supplement brand.
+The vision is to build an immersive, visually spectacular website that combines luxury sports branding, cinematic advertising, high-end motion graphics, advanced interactive experiences and premium e-commerce.
+This must NOT look like a standard online supplement store or a generic AI-generated website.
+The experience should communicate that IRONVEIL sells more than products — it represents discipline, strength, ambition, performance, identity and legacy.
+IMPORTANT: USE MY EXISTING GOOGLE STITCH DESIGNS AS THE PRIMARY SOURCE OF TRUTH. Preserve and implement all existing desktop and mobile designs, layouts, visual hierarchy, content, sections, product imagery and branding. Do not omit or unnecessarily redesign any existing screen.
+ART DIRECTION: Create a premium cinematic visual identity using deep black, charcoal, metallic chrome, silver and controlled electric orange accents. Use powerful typography, dramatic lighting, premium product compositions, layered visuals, sophisticated spacing and distinctive graphic elements.
+CINEMATIC MOTION DESIGN: Push the visual experience to an advanced professional motion-design level.
+Implement:
+
+
+Hollywood-inspired cinematic product reveals.
+
+Advanced GSAP timelines and ScrollTrigger animations.
+
+Complex CSS and SVG keyframe animations.
+
+Massive kinetic typography with text masking and staggered reveals.
+
+Dramatic image transitions and animated clipping masks.
+
+3D product rotations and perspective-based compositions.
+
+High-energy sports motion graphics, speed lines and energy trails.
+
+Cinematic parallax and depth-based movement.
+
+Premium particle and lighting effects.
+
+Smooth, sophisticated section transitions.
+
+Scroll-controlled storytelling sequences.
+HOMEPAGE: Make the homepage an immersive cinematic brand experience with a powerful hero, animated brand identity, premium product showcases, brand philosophy, performance storytelling and the existing community section.
+PRODUCT DETAIL PAGE: Create a premium interactive product showroom with beautiful product presentations, image galleries, ingredients, nutritional information, product benefits, pricing, quantity selection and animated shopping interactions.
+LAB TESTED & VERIFIED PAGE: Create an advanced interactive batch verification experience with animated input fields, verification progress, clear result states and premium visual feedback. Clearly identify all sample verification information as demonstration data.
+INTERACTION DESIGN: Every important click should produce a meaningful, polished response.
+Include sophisticated navigation transitions, magnetic-style buttons, interactive product cards, animated add-to-cart feedback, image galleries, interactive tabs, accordions, selectors, smooth scrolling and premium hover effects.
+COMMUNITY: Preserve the existing community experience and make its visual presentation consistent with the overall IRONVEIL brand identity.
+MOBILE EXPERIENCE: Preserve all existing mobile designs independently. Create mobile-optimized animations, touch interactions, responsive typography and carefully adapted compositions. Do not simply shrink desktop layouts.
+TECHNOLOGY: Build using Next.js and React. Use GSAP, ScrollTrigger, CSS keyframes, SVG animations and Three.js where genuinely useful. Create reusable components, maintain clean code, optimize images and implement smooth performance.
+FUNCTIONAL QUALITY: All visible navigation, links, buttons, forms and controls should work as intended. Avoid dead buttons, fake functionality, unnecessary placeholders and misleading product or laboratory claims.
+PERFORMANCE: Maintain smooth interactions, optimized loading, responsive behavior and accessibility. Support reduced-motion preferences and provide appropriate mobile performance optimizations.
+FINAL CREATIVE VISION:
+Make IRONVEIL feel like an award-winning international sports brand campaign transformed into an interactive digital universe.
+Think cinematic CGI product advertising, elite sports visual storytelling, luxury editorial art direction, experimental motion graphics and next-generation web experiences.
+Every screen should feel art-directed. Every section should tell a story. Every interaction should feel intentional.
+The visitor should feel immersed in the world of IRONVEIL, not merely browsing an ordinary supplement website.
+Create something visually unforgettable, technically sophisticated, emotionally engaging and worthy of presentation as a premium international client project. You can hotlink images from the html

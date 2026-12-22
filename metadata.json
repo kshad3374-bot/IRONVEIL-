@@ -1,0 +1,6 @@
+{
+  "name": "IRONVEIL",
+  "description": "Cinematic sports nutrition storefront, interactive product showroom, and lab-tested batch verification portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
